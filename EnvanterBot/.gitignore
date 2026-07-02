@@ -1,0 +1,15 @@
+## Visual Studio / C# standard ignores
+.vs/
+[Db]in/
+[Oo]bj/
+[Pp]ackages/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Secrets / Configuration files
+appsettings.json
+*.env
+*.local
+credentials.json
